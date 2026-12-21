@@ -2,7 +2,7 @@
 <resources>
   <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
     <item name="android:windowBackground">@drawable/splash</item>
-    <item name="android:statusBarColor">#3B0066</item>
-    <item name="android:navigationBarColor">#3B0066</item>
+    <item name="android:statusBarColor">#3d0240</item>
+    <item name="android:navigationBarColor">#3d0240</item>
   </style>
 </resources>

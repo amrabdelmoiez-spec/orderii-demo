@@ -2,9 +2,9 @@
 <resources>
   <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
     <item name="android:windowBackground">@drawable/splash</item>
-    <item name="android:statusBarColor">#3B0066</item>
-    <item name="android:navigationBarColor">#3B0066</item>
-    <item name="android:windowSplashScreenBackground">#6A0D8B</item>
+    <item name="android:statusBarColor">#3d0240</item>
+    <item name="android:navigationBarColor">#3d0240</item>
+    <item name="android:windowSplashScreenBackground">#58045a</item>
     <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
   </style>
 </resources>

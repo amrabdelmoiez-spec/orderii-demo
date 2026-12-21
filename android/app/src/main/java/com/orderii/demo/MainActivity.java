@@ -13,7 +13,7 @@ public class MainActivity extends Activity {
   protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     web = new WebView(this);
-    web.setBackgroundColor(0xFF3B0066);
+    web.setBackgroundColor(0xFF3D0240);
     WebSettings s = web.getSettings();
     s.setJavaScriptEnabled(true);
     s.setDomStorageEnabled(true);
