@@ -410,7 +410,7 @@ R.home=()=>{
     <div class="promo" data-go="store:grill"><img src="img/promo_food.jpg" alt=""><div class="pt"><small>عرض نهاية الأسبوع</small><b>خصم 25% على<br>مطاعمك المفضلة</b><span>اطلب الحين</span></div></div>
     <div class="promo" data-go="store:roast"><img src="img/promo_coffee.jpg" alt=""><div class="pt"><small>صباحك قهوة</small><b>القهوة الثانية<br>علينا ☕</b><span>من 6 إلى 11 ص</span></div></div>
     <div class="promo" data-go="store:wardhouse"><img src="img/promo_flowers.jpg" alt=""><div class="pt"><small>مناسباتك</small><b>باقات ورد تصل<br>خلال ساعة</b><span>اكتشف</span></div></div>
-    <div class="promo" data-go="store:techzone"><img src="img/promo_tech.jpg" alt=""><div class="pt"><small>إلكترونيات</small><b>قسّطها على ٤<br>بدون فوائد</b><span>تسوّق</span></div></div>
+    <div class="promo" data-go="store:techzone"><img src="img/promo_tech.jpg" alt=""><div class="pt"><small>إلكترونيات</small><b>عروض الجوالات<br>بأسعار مميزة</b><span>تسوّق</span></div></div>
    </div>
    <div class="pad"><div class="sec"><div class="h2">وش تبي اليوم؟<small>كل الخدمات في مكان واحد</small></div></div></div>
    <div class="bento">${CATS.map((c,i)=>`<button class="tile ${c.cls}" data-go="cat:${c.id}" style="animation-delay:${i*.05}s"><img src="img/${c.img}.jpg" alt="" loading="lazy">${c.fast?`<span class="fast">${c.fast}</span>`:''}<div class="tl"><b>${c.n}</b><small>${c.s}</small></div></button>`).join('')}</div>
