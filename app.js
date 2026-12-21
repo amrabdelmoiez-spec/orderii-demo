@@ -807,4 +807,6 @@ if(sn){$('.sn-logo',sn).innerHTML=logo({light:true});$('.sn-roles',sn).innerHTML
 const hashRole=(location.hash||'').slice(1);
 if(['customer','merchant','driver','admin'].includes(hashRole)){S.logged=hashRole==='customer';startRole(hashRole);}else go('splash');
 window.__vero={go,S,R};
+window.__appBack=()=>{const r=$('#sheet-root');if(r&&r.innerHTML){closeSheet();return true;}if(hist.length){back();return true;}return false;};
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();

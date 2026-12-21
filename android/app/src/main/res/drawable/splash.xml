@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item><color android:color="#6A0D8B"/></item>
+  <item android:width="170dp" android:height="138dp" android:gravity="center" android:drawable="@drawable/symbol"/>
+</layer-list>
