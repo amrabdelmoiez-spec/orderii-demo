@@ -281,7 +281,7 @@ function mkMap(el,o){
   if(window.L){
     try{
       const map=L.map(el,{zoomControl:false,attributionControl:true,dragging:!o.static,scrollWheelZoom:false,doubleClickZoom:false,touchZoom:!o.static});
-      L.tileLayer(`https://{s}.basemaps.cartocdn.com/${o.dark?'dark_all':'rastertiles/voyager'}/{z}/{x}/{y}{r}.png`,{subdomains:'abcd',maxZoom:19,attribution:'© OpenStreetMap © CARTO'}).addTo(map);
+      L.tileLayer(o.dark?'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}':'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'© Esri'}).addTo(map);
       map.attributionControl.setPrefix(false);
       if(rt){
         L.polyline(rt,{color:o.dark?'#3b0066':'#ffffff',weight:11,opacity:.9}).addTo(map);
