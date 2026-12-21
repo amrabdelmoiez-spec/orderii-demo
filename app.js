@@ -423,7 +423,7 @@ R.home=()=>{
    <div class="spacer"></div>${bnav('home')}`,
   after(el){
    const car=$('#car',el);
-   const par=()=>$$('.promo',car).forEach(p=>{const r=p.getBoundingClientRect(),c=car.getBoundingClientRect();const off=(r.left+r.width/2-(c.left+c.width/2))/c.width;p.firstElementChild.style.transform=`translateX(${off*-60}px)`;});
+   const par=()=>$$('.promo',car).forEach(p=>{const r=p.getBoundingClientRect(),c=car.getBoundingClientRect();const off=(r.left+r.width/2-(c.left+c.width/2))/c.width;p.firstElementChild.style.transform=`translateX(${Math.max(-50,Math.min(50,off*-50))}px)`;});
    car.addEventListener('scroll',par,{passive:true});par();
    let pi=0;const t=setInterval(()=>{const ps=$$('.promo',car);pi=(pi+1)%ps.length;car.scrollTo({left:ps[pi].offsetLeft-18-(car.scrollWidth-car.clientWidth)*0,behavior:'smooth'});const p=ps[pi];p.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});},3800);onCleanup(()=>clearInterval(t));
    $('#addr',el).parentElement.parentElement.onclick=addrSheet;
